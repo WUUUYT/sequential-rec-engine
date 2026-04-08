@@ -1,0 +1,16 @@
+data/raw/*.json
+data/raw/*.gz
+data/raw/*.csv
+data/raw/*.gitkeep
+data/processed/*.pkl
+data/processed/*.npy
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pt
+*.pth
+checkpoints/
+.env
+.venv/
+.claude
+.python-version
