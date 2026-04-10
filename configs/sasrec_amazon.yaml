@@ -1,0 +1,24 @@
+dataset: amazon_beauty
+data_path: data/processed/amazon_beauty.pkl
+
+# Model architecture
+hidden_size: 64
+num_heads: 2
+num_layers: 2
+max_seq_len: 50
+dropout: 0.2
+
+# Training
+lr: 0.001
+weight_decay: 0.0
+batch_size: 256
+epochs: 200
+eval_every: 10
+patience: 20
+
+# Evaluation
+k: 10
+group_boundaries: [5, 20]
+
+# Paths
+checkpoint_dir: checkpoints
